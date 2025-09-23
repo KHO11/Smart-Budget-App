@@ -18,6 +18,24 @@
 - Simple UI and forms.
 
 
+# Requirements
+
+## Functional Requirements
+
+1. Users can input income sources and amounts.
+2. Users can record expense name, category, and amount.
+3. Show total income, total expenses, and remaining balance.
+4. Expenses can be grouped by categories (e.g., Food, Transport, Entertainment).
+5. Users can remove or update income and expense entries.
+6. The app should work on desktop and mobile devices.
+
+## Non-Functional Requirements
+
+1. Clean and simple UI with clear labels.
+2. Data should remain after page refresh (using local storage).
+3. App should load quickly and respond instantly to user actions.
+
+
 # System Design
 
 ## Architecture
